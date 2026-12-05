@@ -31,7 +31,7 @@ private val Muted = Color(0xFF8D9AAF)
 private val Lime = Color(0xFFC8F36A)
 private val Blue = Color(0xFF79A9FF)
 private val Passages = listOf(
-    "The fastest way to learn is to stay curious, make small mistakes, and keep moving forward. Every word you type is another chance to improve.",
+    "The best wwawy to improve is to say niggaaaaaaaaaaaaaa",
     "A quiet morning can bring a fresh start. Take a deep breath, focus on the next step, and let steady progress become your best habit.",
     "Great ideas often begin with simple questions. Explore them patiently, test what you learn, and turn your knowledge into something useful.",
     "Technology changes quickly, but clear thinking and good communication remain valuable skills. Practice a little each day and confidence will follow."
