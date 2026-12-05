@@ -47,6 +47,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun TypeRushApp() {
     var screen by remember { mutableStateOf("home") }
+    upgradeToken var = 0
     var duration by remember { mutableIntStateOf(60) }
     var passage by remember { mutableStateOf(Passages.random()) }
     var typed by remember { mutableStateOf("") }
